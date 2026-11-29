@@ -1,0 +1,226 @@
+{
+  "vehicles": [
+    {
+      "id": "opel-crossland",
+      "make": "Opel",
+      "model": "Crossland",
+      "name": "Opel Crossland",
+      "year": "",
+      "fuelType": "Benzina",
+      "fuelRecords": [
+        {
+          "date": "2026-07-04",
+          "amount": 50,
+          "pricePerLiter": 1.956,
+          "km": 580,
+          "liters": 25.56237218813906,
+          "kmPerLiter": 22.6896,
+          "station": "Q8"
+        },
+        {
+          "date": "2026-07-14",
+          "amount": 25,
+          "pricePerLiter": 2.029,
+          "km": 174.2,
+          "liters": 12.32134056185313,
+          "kmPerLiter": 14.138071999999998,
+          "station": "TOIL"
+        },
+        {
+          "date": "2026-07-19",
+          "amount": 20,
+          "pricePerLiter": 2.014,
+          "km": 227,
+          "liters": 9.9304865938431,
+          "kmPerLiter": 22.8589,
+          "station": "Eni live"
+        },
+        {
+          "date": "2026-07-24",
+          "amount": 40,
+          "pricePerLiter": 2.153,
+          "km": 523.8,
+          "liters": 18.57872735717603,
+          "kmPerLiter": 28.193535,
+          "station": "Eni"
+        },
+        {
+          "date": "2026-08-02",
+          "amount": 70.01,
+          "pricePerLiter": 2.059,
+          "km": 694.1,
+          "liters": 34.00194269062652,
+          "kmPerLiter": 20.41353949435795,
+          "station": "IP"
+        },
+        {
+          "date": "2026-08-17",
+          "amount": 20.09,
+          "pricePerLiter": 2.094,
+          "km": 150.8,
+          "liters": 9.594078319006686,
+          "kmPerLiter": 15.71802887008462,
+          "station": "Q8"
+        },
+        {
+          "date": "2026-08-21",
+          "amount": 15.01,
+          "pricePerLiter": 2.099,
+          "km": 156,
+          "liters": 7.151024297284421,
+          "kmPerLiter": 21.815056628914057,
+          "station": "TOIL"
+        },
+        {
+          "date": "2024-08-26",
+          "amount": 20,
+          "pricePerLiter": 2.199,
+          "km": 156,
+          "liters": 9.095043201455207,
+          "kmPerLiter": 17.1522,
+          "station": "Eni live"
+        },
+        {
+          "date": "2026-08-30",
+          "amount": 30,
+          "pricePerLiter": 2.139,
+          "km": 203,
+          "liters": 14.025245441795233,
+          "kmPerLiter": 14.473899999999999,
+          "station": "Eni"
+        },
+        {
+          "date": "2026-09-10",
+          "amount": 35.01,
+          "pricePerLiter": 2.199,
+          "km": 292,
+          "liters": 15.92087312414734,
+          "kmPerLiter": 18.34070265638389,
+          "station": "Esso"
+        },
+        {
+          "date": "2026-09-18",
+          "amount": 30,
+          "pricePerLiter": 2.349,
+          "km": 260,
+          "liters": 12.771392081736908,
+          "kmPerLiter": 20.358000000000004,
+          "station": "Esso"
+        },
+        {
+          "date": "2026-09-23",
+          "amount": 10,
+          "pricePerLiter": 2.349,
+          "km": 201,
+          "liters": 4.257130693912303,
+          "kmPerLiter": 47.2149,
+          "station": "Esso"
+        },
+        {
+          "date": "2026-09-24",
+          "amount": 30,
+          "pricePerLiter": 2.339,
+          "km": 192,
+          "liters": 12.825994014536127,
+          "kmPerLiter": 14.9696,
+          "station": "Esso"
+        },
+        {
+          "date": "2026-09-28",
+          "amount": 15,
+          "pricePerLiter": 2.19,
+          "km": 130.2,
+          "liters": 6.8493150684931505,
+          "kmPerLiter": 19.0092,
+          "station": "Eni"
+        },
+        {
+          "date": "2026-09-01",
+          "amount": 35.01,
+          "pricePerLiter": 2.19,
+          "km": 319,
+          "liters": 15.986301369863012,
+          "kmPerLiter": 19.954584404455872,
+          "station": "Eni"
+        },
+        {
+          "date": "2026-10-06",
+          "amount": 35.05,
+          "pricePerLiter": 2.254,
+          "km": 350,
+          "liters": 15.550133096716946,
+          "kmPerLiter": 22.50784593437946,
+          "station": "Eni"
+        },
+        {
+          "date": "2026-10-18",
+          "amount": 40,
+          "pricePerLiter": 2.194,
+          "km": 329,
+          "liters": 18.23154056517776,
+          "kmPerLiter": 18.04565,
+          "station": "Eni"
+        },
+        {
+          "date": "2026-10-27",
+          "amount": 20,
+          "pricePerLiter": 2.29,
+          "km": 136,
+          "liters": 8.73362445414847,
+          "kmPerLiter": 15.572000000000001,
+          "station": "Esso"
+        },
+        {
+          "date": "2026-10-30",
+          "amount": 30,
+          "pricePerLiter": 2.209,
+          "km": 311,
+          "liters": 13.580805794477138,
+          "kmPerLiter": 22.899966666666668,
+          "station": "Q8"
+        },
+        {
+          "date": "2026-11-03",
+          "amount": 50,
+          "pricePerLiter": 2.21,
+          "km": 400,
+          "liters": 22.624434389140273,
+          "kmPerLiter": 17.68,
+          "station": "Esso"
+        },
+        {
+          "date": "2026-11-12",
+          "amount": 50,
+          "pricePerLiter": 2.199,
+          "km": 476,
+          "liters": 22.73760800363802,
+          "kmPerLiter": 20.934479999999997,
+          "station": "Esso"
+        },
+        {
+          "date": "2026-11-22",
+          "amount": 52.01,
+          "pricePerLiter": 2.189,
+          "km": null,
+          "liters": 23.75970762905436,
+          "kmPerLiter": null,
+          "station": "Esso"
+        }
+      ],
+      "expenses": [
+        {
+          "date": "2026-09-16",
+          "type": "Ordinaria",
+          "detail": "ADBlue",
+          "amount": 9.9
+        }
+      ]
+    }
+  ],
+  "importNotes": [
+    "Importazione iniziale dal file Resoconto benzina.xlsx.",
+    "I dati originali sono stati mantenuti senza correzioni automatiche.",
+    "La data 2024-08-26 è stata conservata esattamente come nel file.",
+    "Il rifornimento del 2026-11-22 non contiene il valore Km."
+  ]
+}
