@@ -1,0 +1,9 @@
+{
+  "name": "EMAGU Auto",
+  "short_name": "EMAGU Auto",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d131a",
+  "theme_color": "#111820",
+  "icons": []
+}
